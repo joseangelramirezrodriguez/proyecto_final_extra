@@ -1,0 +1,46 @@
+El algoritmo del procedimiento agragado o modificado 
+1: Iniciar el programa y definir el precio base de la cotización en 2000 Quetzales.
+
+2: Crear un bucle(circlo)donde el usuario tiene que indicar si desea salir del programa.
+
+3: solicitar que el usuario diga la frace "SALIR".
+
+Decisión: si el usuario escribe la frace "SALIR", el programa se cerrara.
+
+4: se le pide al usuario que ingrese al usuario que escriba su edad con numeros.
+
+5: se utiliza las cotizaciones propocionadas para las edades asignadas:
+
+Decisión: Si la edad es mayor o igual a 18 y menor a 25, calcular un recargo del 10% sobre el precio base.
+
+Decisión: Si la edad es mayor o igual a 25 y menor a 50, calcular un recargo del 20% sobre el precio base.
+
+Decision: Si la edad es mayor o igual a 50, calcular un recargo del 30% sobre el precio base.
+
+6:se le pide al usuario indicar si tiene conyuge con dos respuestas, si o no.
+
+Decision: Si el usuario indica tener conyuge se utiliza el mismo recargo de edades ya estructurados.
+
+Decision: Si el usuario indica no tener conyuge salta la primera decision del paso 6.
+
+7: Se le pide al usuario indicar si tiene algun hijo/hija.
+
+Decision: Si el usuario indica tener hijos/hijas utilizar un recargo del 20%.
+
+Decision: Si el usuario indica no tener hijos/hijas saltar la primera decision del paso 7.
+
+8:se le pide al usuario si posee alguna propiedad(de no tener propiedad indicada con 0 se salta este paso)
+
+Decision: si el usuario indica poseer una se le cotizara un recargo del 35%.
+
+9: Se le pide al usuario que coloque su salario mensual para un recargo del 5% a su salario.
+
+10: agregar un sistema de alertas para mostrar los resultados propocionados por el usuario con su respectiva area solicitada.
+
+11:cerrar el bucle(ciclo) con la palabra ingresada por el usuario "SALIR"
+
+12:guardar el archvi y cerrar el programa donde se realizo el archivo
+
+13: El que procedio a la creacion del archivo/programa de la empresa TK-U se va comer.
+
+14:fin del procedimiento.
